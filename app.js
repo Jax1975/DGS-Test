@@ -22,7 +22,7 @@ const statusLabel = status => ({ approved: "Active", pending: "Pending approval"
 function auth(message = "") {
   app.innerHTML = `
     <main class="auth card">
-      <div class="brand-mark">DGS</div>
+      <img class="brand-logo login-logo" src="assets/dgs-logo.webp" alt="DGS – Dynamic Ground Solutions">
       <h1>DGS APP</h1>
       <p class="muted">${mode === "login" ? "Login to your dashboard" : "Register an account; admin approval is required before login."}</p>
       <div class="tabs">
@@ -68,7 +68,7 @@ function frame(content, section = "") {
   const isAdmin = me.role === "admin";
   app.innerHTML = `
     <header class="topbar">
-      <div class="topbar-brand"><span class="brand-mark small">DGS</span><strong>DGS APP</strong></div>
+      <div class="topbar-brand"><img class="brand-logo header-logo" src="assets/dgs-logo.webp" alt="DGS – Dynamic Ground Solutions"><strong>DGS APP</strong></div>
       <nav class="topbar-actions">
         ${isAdmin ? `<button class="btn ${section === "users" ? "active" : "secondary"}" id="user-menu">User profiles</button>` : ""}
         <span class="signed-in">${esc(me.name)}</span>
